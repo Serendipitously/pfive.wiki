@@ -134,6 +134,10 @@ The user should be able to save different searches, either locally through cooki
 
 RCH: the user should be able to combine the results of multiple saved searches
 
+### (RCH) Subscribe to Searches
+
+The user should be able to "star" or "subscribe" to some of their own searches. When the server updates it's database from ex-hentai it will check them against the "starred" searches for each user and give then a notification for it (either in the app or in an email)
+
 ### User Authentication
 
 Some sort of password should be used to prevent drive-by attacks by unscrupulous DDOSers.
