@@ -2,7 +2,7 @@
 
 PFive will be a data-driven web application to improve the browse and search capabilities of ex-hentai.org.
 
-## Overview of Technologies
+## Overview of technologies
 
 - Frontend: [React.js](https://facebook.github.io/react/)
 
@@ -16,4 +16,14 @@ PFive will be a data-driven web application to improve the browse and search cap
 
     Postgres is the preferred database to use with a Django server, and Django comes with excellent integration with it. It's likely we will use the default SQLlite database that Django comes with out of the box for a bit but I'd like to switch over to Postgres soon. Also Heroku comes with Postgres integration by default anyways so it will make deployment easy.
 
-- Deployment: WIP
+- Deployment: [Heroku](https://www.heroku.com/) AWS Hosting
+
+    Heroku is a virtual server abstraction on top of Amazon Web Services EC2 instances. It is industry standard for startups, has excellent integration with GitHub, Postgres hosting, and CircleCi which will make automating public deployments very easy. Heroku lets user accounts create free Heroku instances with limited ram, processing speed, and number of database connections, but these instances will be perfectly adequate for our needs.
+
+- Job Queuing: Celery
+
+    Celery is an open source python library for defining and scheduling server tasks. We use this at work for several important tasks and I'd like to learn more about it. Celery will let us schedule and automate the process of scanning ex-hentai and farther down the line we can use it for other ops tasks (like emails, db clean up, etc).
+
+- Continuous Integration: CircleCi
+
+    CircleCi is a hosted continuous integration solution with excellent integrations with GitHub. We use it for our CI and deployment needs at work and I use it on all my personal projects now. CircleCi is very, **very** easy to set up and will let us offload running our tests and deployments into the cloud. A free CircleCi account can be linked to a GitHub account and gives you 1 Container for free, which will be fine for our small project.
