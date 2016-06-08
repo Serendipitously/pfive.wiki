@@ -2,7 +2,7 @@
 
 PFive will be a data-driven web application to improve the browse and search capabilities of ex-hentai.org.
 
-## Overview of technologies
+## Overview of Technologies
 
 - Frontend: [React.js](https://facebook.github.io/react/)
 
