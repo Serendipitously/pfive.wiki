@@ -2,6 +2,8 @@
 
 This is a living document outlining our development strategy. Development will be broken up in to bite sized phases, each with concrete feature sets and a deliverable. Each feature or primary task will be a line item in a phase listed below. Check off tasks as they are completed. As development progresses and features are finished, redesigned, or rescoped, please update this document.
 
+---
+
 ## Phase 1 (6/8/2016)
 
 - Set up local development environment with Python, Node, Pip, Git and anything else we might need
