@@ -2,7 +2,7 @@
 
 ### Contents
 
-* [[Project Outline|PFive-Project-Outline]]
-* [[Development Roadmap](https://github.com/Serendipitously/pfive/wiki/Development-Roadmap)
-* [[System Architecture](https://github.com/Serendipitously/pfive/wiki/System-Architecture)
+* [[Project Outline | PFive-Project-Outline]]
+* [[Development Roadmap | Development-Roadmap]]
+* [[System Architecture | System-Architecture]]
 * [[Data Model | Data-Model ]]
