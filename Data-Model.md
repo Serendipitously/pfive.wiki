@@ -49,3 +49,21 @@ Representing a single image gallery imported from ex-hentai
          ]
        }
      ]
+
+### Search
+Represents search created and saved by a user.
+
+- user: one-to-one, Foreign_Key=UserProfile, required
+- name: String, required
+- description: String, optional
+- subscribed: Boolean, default=false, required
+- criteria: one-to-many, Foreign_Key=Criteria
+    * WIP, it might not be efficient to make Critieria its own model/table
+
+### Criteria
+Represents a criteria restriction which makes up a search
+
+- type: Enum, [hard_include, hard_exclude, soft_include, soft_exclude], required
+- query_param: String, required
+    * This would be the specific artist/tag/genre this Criteria would influence
+- weight: Integer, required if type is [soft_include, soft_exclude]
