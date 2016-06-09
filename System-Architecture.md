@@ -4,6 +4,8 @@ PFive will be a data-driven web application to improve the browse and search cap
 
 ## Overview of technologies
 
+### Core App
+
 - Frontend: [React.js](https://facebook.github.io/react/)
 
     Realistically we can use any modern single-page app frame work (Angular.js, Angular2.js, Ember.js, React.js, to name a few). I'm leaning towards React because I haven't used it in depth before and it would be a good learning experience. The front end is not going to be particularly complicated, pretty much the filter page will be the only non-trivial element, so I'm not worried about the front-end scope getting out of hand. My Dad is currently researching React for his own company so he will be a good source of examples and advice to jump start us.
@@ -12,17 +14,20 @@ PFive will be a data-driven web application to improve the browse and search cap
 
     Django is a fully mature python-based server framework. We use it at work and I'd like to make a full application with it from the ground up to learn it better. There are plenty of tutorials out there for setting up a Django RESTful backend.
 
-- Database: [PostgreSQL](https://www.postgresql.org/) Database
-
-    Postgres is the preferred database to use with a Django server, and Django comes with excellent integration with it. It's likely we will use the default SQLlite database that Django comes with out of the box for a bit but I'd like to switch over to Postgres soon. Also Heroku comes with Postgres integration by default anyways so it will make deployment easy.
-
-- Deployment: [Heroku](https://www.heroku.com/) AWS Hosting
-
-    Heroku is a virtual server abstraction on top of Amazon Web Services EC2 instances. It is industry standard for startups, has excellent integration with GitHub, Postgres hosting, and CircleCi which will make automating public deployments very easy. Heroku lets user accounts create free Heroku instances with limited ram, processing speed, and number of database connections, but these instances will be perfectly adequate for our needs.
 
 - Job Queuing: [Celery](http://www.celeryproject.org/)
 
     Celery is an open source python library for defining and scheduling server tasks. We use this at work for several important tasks and I'd like to learn more about it. Celery will let us schedule and automate the process of scanning ex-hentai and farther down the line we can use it for other ops tasks (like emails, db clean up, etc).
+
+- Database: [PostgreSQL](https://www.postgresql.org/) Database
+
+    Postgres is the preferred database to use with a Django server, and Django comes with excellent integration with it. It's likely we will use the default SQLlite database that Django comes with out of the box for a bit but I'd like to switch over to Postgres soon. Also Heroku comes with Postgres integration by default anyways so it will make deployment easy.
+
+### Support Services
+
+- Deployment: [Heroku](https://www.heroku.com/) AWS Hosting
+
+    Heroku is a virtual server abstraction on top of Amazon Web Services EC2 instances. It is industry standard for startups, has excellent integration with GitHub, Postgres hosting, and CircleCi which will make automating public deployments very easy. Heroku lets user accounts create free Heroku instances with limited ram, processing speed, and number of database connections, but these instances will be perfectly adequate for our needs.
 
 - Continuous Integration: [CircleCi](https://circleci.com/)
 
