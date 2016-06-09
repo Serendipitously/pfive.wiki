@@ -12,4 +12,11 @@ This is a living document outlining our development strategy. Development will b
     - For this phase, simply use the SQLite database that comes prepackaged with Django
 - Define the data models in the tech document. Test them using Django's built in admin CRUD UI
 
+---
+
 ## Phase 2
+
+- Add basic user authentication ([Django.auth](https://docs.djangoproject.com/en/1.9/topics/auth/))
+- Allow users to edit their own name and profile (to test user CRUD)
+- Upgrade to a Postgres Database ([Linux tutorial](https://www.digitalocean.com/community/tutorials/how-to-use-postgresql-with-your-django-application-on-ubuntu-14-04))
+- Add some initial data 
