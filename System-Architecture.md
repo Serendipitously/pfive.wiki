@@ -31,4 +31,4 @@ PFive will be a data-driven web application to improve the browse and search cap
 
 - Continuous Integration: [CircleCi](https://circleci.com/)
 
-    CircleCi is a hosted continuous integration solution with excellent integrations with GitHub. We use it for our CI and deployment needs at work and I use it on all my personal projects now. CircleCi is very, **very** easy to set up and will let us offload running our tests and deployments into the cloud. A free CircleCi account can be linked to a GitHub account and gives you 1 Container for free, which will be fine for our small project.
+    CircleCi is a hosted continuous integration solution with excellent integrations with GitHub. We use it for our CI and deployment needs at work and I use it on all my personal projects now. CircleCi is very, **very** easy to set up and will let us offload running our tests and deployments into the cloud. You can link your GitHub account to CircleCi and get 1 Container for free, which will be fine for our small project.
