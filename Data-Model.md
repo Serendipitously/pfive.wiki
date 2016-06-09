@@ -22,7 +22,7 @@ Extends the default Django auth User with any application specific fields
 - searches: one-to-many, Foreign_Key=Search, can be empty
 
 ### Gallary
-Representing a single image gallery imported from ex-hentai
+Representing a single image gallery imported from ex-hentai. We need to think about which fields we actually want to capture. And remember that fields like `torrentcount` are likely to change and be out of date later since we have no plans to update already captured galleries.
 
     "gmetadata": [
        {
