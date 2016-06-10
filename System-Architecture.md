@@ -23,6 +23,10 @@ PFive will be a data-driven web application to improve the browse and search cap
 
     Postgres is the preferred database to use with a Django server, and Django comes with excellent integration with it. It's likely we will use the default SQLlite database that Django comes with out of the box for a bit but I'd like to switch over to Postgres soon. Also Heroku comes with Postgres integration by default anyways so it will make deployment easy.
 
+- Search and Filtering: [Elastic Search](https://www.elastic.co/)
+
+    Elastic Search is an open source, scalable, document indexing and processing framework build in Apache Lucena. It is free if we host our own (which I'm sure we can do on Heroku). Elastic Search will take care of the text matching, fuzzy searching, and indexing of the galleries for us, however we will still need to design the data model that uses it. ES uses its own JSON based query language that we will have to learn. This looks like a [promising tutorial](http://joelabrahamsson.com/elasticsearch-101/).
+
 ### Support Services
 
 - Deployment: [Heroku](https://www.heroku.com/) AWS Hosting
