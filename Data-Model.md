@@ -19,7 +19,7 @@
 Extends the default Django auth User with any application specific fields
 
 - user: one-to-one, Foreign_Key=User, required
-- searches: one-to-many, Foreign_Key=Search, can be empty
+- filters: one-to-many, Foreign_Key=Search, can be empty
 
 ### Gallary
 Representing a single image gallery imported from ex-hentai. We need to think about which fields we actually want to capture. And remember that fields like `torrentcount` are likely to change and be out of date later since we have no plans to update already captured galleries.
@@ -50,8 +50,8 @@ Representing a single image gallery imported from ex-hentai. We need to think ab
        }
      ]
 
-### Search
-Represents search created and saved by a user.
+### Filter
+Represents a set of criteria created and saved by a user.
 
 - user: one-to-one, Foreign_Key=UserProfile, required
 - name: String, required
