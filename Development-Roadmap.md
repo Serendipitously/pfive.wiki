@@ -6,10 +6,10 @@ This is a living document outlining our development strategy. Development will b
 
 ## Phase 1 (6/8/2016)
 
-- Set up local development environment with Python, Node, Pip, Git and anything else we might need
-    - Create a "Developer Ramp-up" document on this wiki detailing the results of the process
-- Set up a simple Django server ([Tutorial](https://docs.djangoproject.com/en/1.9/intro/tutorial01/))
-    - For this phase, simply use the SQLite database that comes prepackaged with Django
+- Set up local development environment with Python, Node, Pip, Git and anything else we might need [DONE]
+    - Create a "Developer Ramp-up" document on this wiki detailing the results of the process [DONE]
+- Set up a simple Django server ([Tutorial](https://docs.djangoproject.com/en/1.9/intro/tutorial01/)) [DONE]
+    - For this phase, simply use the SQLite database that comes prepackaged with Django [DONE]
 - Define the data models in the tech document. Test them using Django's built in admin CRUD UI
 
 ---
