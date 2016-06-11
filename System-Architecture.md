@@ -12,7 +12,7 @@ PFive will be a data-driven web application to improve the browse and search cap
 
 - Backend: [Django](https://www.djangoproject.com/) (Python) server backend.
 
-    Django is a fully mature python-based server framework. We use it at work and I'd like to make a full application with it from the ground up to learn it better. There are plenty of tutorials out there for setting up a Django RESTful backend.
+    Django is a fully mature python-based server framework. We use it at work and I'd like to make a full application with it from the ground up to learn it better. There are plenty of tutorials out there for setting up a Django RESTful backend. [Django Rest Framework](http://www.django-rest-framework.org/) is another open-source framework that makes building a RESTful api on Django even easier. Following their [quickstart guide](http://www.django-rest-framework.org/tutorial/quickstart/).
 
 
 - Job Queuing: [Celery](http://www.celeryproject.org/)
