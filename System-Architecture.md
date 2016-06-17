@@ -27,6 +27,10 @@ PFive will be a data-driven web application to improve the browse and search cap
 
     Elastic Search is an open source, scalable, document indexing and processing framework build in Apache Lucena. It is free if we host our own (which I'm sure we can do on Heroku). Elastic Search will take care of the text matching, fuzzy searching, and indexing of the galleries for us, however we will still need to design the data model that uses it. ES uses its own JSON based query language that we will have to learn. This looks like a [promising tutorial](http://joelabrahamsson.com/elasticsearch-101/).
 
+- HTML Parsing: [BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/bs4/doc/)
+
+    Beautiful Soup is a python library for easily parsing and navigating html pages from an external source. It appears to provide a very simple interface to search the DOM tree for specific elements and return data form them. This looks like exactly what we need for the sync tasks.
+
 ### Support Services
 
 - Deployment: [Heroku](https://www.heroku.com/) AWS Hosting
