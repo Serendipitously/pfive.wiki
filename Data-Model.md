@@ -49,6 +49,7 @@ Representing a single image gallery imported from ex-hentai. We need to think ab
          ]
        }
      ]
+Galleries are updated with different versions as more chapters are added. Child galleries are usually `expunged` but remain in the database and are accessible.
 
 ### Filter
 Represents a set of criteria created and saved by a user.
