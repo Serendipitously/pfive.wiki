@@ -7,4 +7,4 @@ However, exhentai has throttling and bot detection systems on this endpoint whic
 ##The following tests are hitting the g.e-hentai.org homepage (simply because I don't have authentication set up quite yet)##
 - Refresh 5 times in 5 seconds: 1 Hour ban on 6th retry.
 - Refresh 4 times in 5 seconds, then 2 times 1 min later: 1 Hour ban on third retry.
-- Refresh 4 times in 5 seconds, then 3 times 15 min later: 1 Hour ban on 4th retry.
+- Refresh 4 times in 5 seconds, then 3 times 15 min later: 24 Hour ban on 4th retry. (likely because I had been banned on this IP before)
