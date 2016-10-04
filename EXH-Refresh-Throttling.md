@@ -1,5 +1,3 @@
-#Exhentai Page Refresh Throttling#
-
 Because there is no 'search', or 'browsable' API available for exhentai.org, the only way to detect new galleries being added to the system (and receive their gallery_id + gallery_token combinations) we must hit the main exhentai home page and scan the HTML for the links to the 25 newest galleries.
 
 However, exhentai has throttling and bot detection systems on this endpoint which will IP ban you after a certain number of automated refreshes. Below are some of the current test cases to see what these throttling limits are to determine a scheme to low-profile them.
