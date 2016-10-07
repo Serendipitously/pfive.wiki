@@ -7,3 +7,4 @@ However, exhentai has throttling and bot detection systems on this endpoint whic
 - Refresh 4 times in 5 seconds, then 2 times 1 min later: 1 Hour ban on third retry.
 - Refresh 4 times in 5 seconds, then 3 times 15 min later: 24 Hour ban on 4th retry. (likely because I had been banned on this IP before)
 - Requesting increasing page numbers each second, refreshed 6 times in 10 seconds: 1 Hour ban on 7th retry.
+- Requesting increasing page numbers once a min, refreshed 7 times before 1 Hour ban on 8th retry
